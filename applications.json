@@ -1,0 +1,2298 @@
+[
+  {
+    "atomicNumber": 1,
+    "symbol": "H",
+    "applications": [
+      {
+        "category": "Chemical industry",
+        "description": "ammonia and methanol production"
+      },
+      {
+        "category": "Petroleum refining",
+        "description": "hydroprocessing"
+      },
+      {
+        "category": "Energy",
+        "description": "fuel cells"
+      },
+      {
+        "category": "Aerospace",
+        "description": "rocket propellant"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/1"
+  },
+  {
+    "atomicNumber": 2,
+    "symbol": "He",
+    "applications": [
+      {
+        "category": "Cryogenics",
+        "description": "cooling superconducting MRI magnets"
+      },
+      {
+        "category": "Industry",
+        "description": "leak detection and shielding gas"
+      },
+      {
+        "category": "Science",
+        "description": "low-temperature research"
+      },
+      {
+        "category": "Aviation",
+        "description": "lifting gas"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/2"
+  },
+  {
+    "atomicNumber": 3,
+    "symbol": "Li",
+    "applications": [
+      {
+        "category": "Energy",
+        "description": "lithium-ion batteries (compounds)"
+      },
+      {
+        "category": "Materials",
+        "description": "lightweight alloys"
+      },
+      {
+        "category": "Medicine",
+        "description": "prescribed lithium salts"
+      },
+      {
+        "category": "Industry",
+        "description": "specialty glass and ceramics"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/3"
+  },
+  {
+    "atomicNumber": 4,
+    "symbol": "Be",
+    "applications": [
+      {
+        "category": "Aerospace",
+        "description": "lightweight stiff components"
+      },
+      {
+        "category": "Optics",
+        "description": "X-ray windows and precision mirrors"
+      },
+      {
+        "category": "Electronics",
+        "description": "copper-beryllium alloys"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/4"
+  },
+  {
+    "atomicNumber": 5,
+    "symbol": "B",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "borosilicate glass and boron carbide"
+      },
+      {
+        "category": "Agriculture",
+        "description": "borate micronutrients"
+      },
+      {
+        "category": "Electronics",
+        "description": "semiconductor doping"
+      },
+      {
+        "category": "Cleaning",
+        "description": "borate compounds"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/5"
+  },
+  {
+    "atomicNumber": 6,
+    "symbol": "C",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "graphite electrodes and diamond cutting tools"
+      },
+      {
+        "category": "Energy",
+        "description": "graphite battery anodes"
+      },
+      {
+        "category": "Industry",
+        "description": "steel and carbon fibres"
+      },
+      {
+        "category": "Electronics",
+        "description": "carbon-based materials"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/6"
+  },
+  {
+    "atomicNumber": 7,
+    "symbol": "N",
+    "applications": [
+      {
+        "category": "Agriculture",
+        "description": "ammonia and nitrogen fertilizers"
+      },
+      {
+        "category": "Food",
+        "description": "protective packaging gas"
+      },
+      {
+        "category": "Cryogenics",
+        "description": "liquid nitrogen cooling"
+      },
+      {
+        "category": "Industry",
+        "description": "inert atmospheres"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/7"
+  },
+  {
+    "atomicNumber": 8,
+    "symbol": "O",
+    "applications": [
+      {
+        "category": "Medicine",
+        "description": "supplemental oxygen"
+      },
+      {
+        "category": "Industry",
+        "description": "steelmaking and metal cutting"
+      },
+      {
+        "category": "Environment",
+        "description": "wastewater treatment"
+      },
+      {
+        "category": "Aerospace",
+        "description": "oxidizer"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/8"
+  },
+  {
+    "atomicNumber": 9,
+    "symbol": "F",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "fluoropolymers"
+      },
+      {
+        "category": "Dentistry",
+        "description": "fluoride compounds"
+      },
+      {
+        "category": "Refrigeration",
+        "description": "fluorinated compounds"
+      },
+      {
+        "category": "Electronics",
+        "description": "semiconductor processing"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/9"
+  },
+  {
+    "atomicNumber": 10,
+    "symbol": "Ne",
+    "applications": [
+      {
+        "category": "Lighting",
+        "description": "red-orange discharge signs"
+      },
+      {
+        "category": "Science",
+        "description": "helium-neon lasers"
+      },
+      {
+        "category": "Electronics",
+        "description": "specialty discharge devices"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/10"
+  },
+  {
+    "atomicNumber": 11,
+    "symbol": "Na",
+    "applications": [
+      {
+        "category": "Industry",
+        "description": "chemical manufacture"
+      },
+      {
+        "category": "Materials",
+        "description": "sodium-vapour lamps"
+      },
+      {
+        "category": "Energy",
+        "description": "sodium-based batteries"
+      },
+      {
+        "category": "Everyday",
+        "description": "sodium chloride and other sodium compounds"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/11"
+  },
+  {
+    "atomicNumber": 12,
+    "symbol": "Mg",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "lightweight alloys"
+      },
+      {
+        "category": "Industry",
+        "description": "metal production"
+      },
+      {
+        "category": "Medicine",
+        "description": "magnesium salts"
+      },
+      {
+        "category": "Lighting",
+        "description": "bright-burning specialty illumination"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/12"
+  },
+  {
+    "atomicNumber": 13,
+    "symbol": "Al",
+    "applications": [
+      {
+        "category": "Transport",
+        "description": "lightweight vehicles and aircraft"
+      },
+      {
+        "category": "Construction",
+        "description": "windows and structures"
+      },
+      {
+        "category": "Packaging",
+        "description": "cans and foil"
+      },
+      {
+        "category": "Electrical",
+        "description": "power transmission"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/13"
+  },
+  {
+    "atomicNumber": 14,
+    "symbol": "Si",
+    "applications": [
+      {
+        "category": "Electronics",
+        "description": "semiconductor chips"
+      },
+      {
+        "category": "Energy",
+        "description": "solar cells"
+      },
+      {
+        "category": "Construction",
+        "description": "silica and silicates in glass and concrete"
+      },
+      {
+        "category": "Materials",
+        "description": "silicone polymers"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/14"
+  },
+  {
+    "atomicNumber": 15,
+    "symbol": "P",
+    "applications": [
+      {
+        "category": "Agriculture",
+        "description": "phosphate fertilizers"
+      },
+      {
+        "category": "Biology",
+        "description": "phosphorus compounds in nutrition"
+      },
+      {
+        "category": "Industry",
+        "description": "phosphoric acid and phosphate chemicals"
+      },
+      {
+        "category": "Safety",
+        "description": "red phosphorus in matches"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/15"
+  },
+  {
+    "atomicNumber": 16,
+    "symbol": "S",
+    "applications": [
+      {
+        "category": "Industry",
+        "description": "sulfuric acid manufacture"
+      },
+      {
+        "category": "Agriculture",
+        "description": "fertilizers and fungicides"
+      },
+      {
+        "category": "Materials",
+        "description": "rubber vulcanization"
+      },
+      {
+        "category": "Chemical industry",
+        "description": "sulfur compounds"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/16"
+  },
+  {
+    "atomicNumber": 17,
+    "symbol": "Cl",
+    "applications": [
+      {
+        "category": "Water",
+        "description": "disinfection"
+      },
+      {
+        "category": "Materials",
+        "description": "PVC manufacture"
+      },
+      {
+        "category": "Chemical industry",
+        "description": "chlorinated intermediates"
+      },
+      {
+        "category": "Everyday",
+        "description": "chloride salts and bleach compounds"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/17"
+  },
+  {
+    "atomicNumber": 18,
+    "symbol": "Ar",
+    "applications": [
+      {
+        "category": "Industry",
+        "description": "welding shielding gas"
+      },
+      {
+        "category": "Lighting",
+        "description": "lamp filling gas"
+      },
+      {
+        "category": "Manufacturing",
+        "description": "inert atmospheres"
+      },
+      {
+        "category": "Science",
+        "description": "analytical instruments"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/18"
+  },
+  {
+    "atomicNumber": 19,
+    "symbol": "K",
+    "applications": [
+      {
+        "category": "Agriculture",
+        "description": "potash fertilizers"
+      },
+      {
+        "category": "Medicine",
+        "description": "potassium salts"
+      },
+      {
+        "category": "Industry",
+        "description": "potassium hydroxide in soaps and chemicals"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/19"
+  },
+  {
+    "atomicNumber": 20,
+    "symbol": "Ca",
+    "applications": [
+      {
+        "category": "Construction",
+        "description": "cement, lime and plaster"
+      },
+      {
+        "category": "Agriculture",
+        "description": "soil amendments"
+      },
+      {
+        "category": "Nutrition",
+        "description": "calcium salts"
+      },
+      {
+        "category": "Metallurgy",
+        "description": "calcium compounds in steel processing"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/20"
+  },
+  {
+    "atomicNumber": 21,
+    "symbol": "Sc",
+    "applications": [
+      {
+        "category": "Aerospace",
+        "description": "aluminium-scandium alloys"
+      },
+      {
+        "category": "Lighting",
+        "description": "metal-halide lamps"
+      },
+      {
+        "category": "Energy",
+        "description": "scandia-stabilized ceramic electrolytes"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/21"
+  },
+  {
+    "atomicNumber": 22,
+    "symbol": "Ti",
+    "applications": [
+      {
+        "category": "Aerospace",
+        "description": "strong lightweight alloys"
+      },
+      {
+        "category": "Medicine",
+        "description": "implants"
+      },
+      {
+        "category": "Industry",
+        "description": "corrosion-resistant equipment"
+      },
+      {
+        "category": "Pigments",
+        "description": "titanium dioxide"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/22"
+  },
+  {
+    "atomicNumber": 23,
+    "symbol": "V",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "high-strength steel and titanium alloys"
+      },
+      {
+        "category": "Energy",
+        "description": "vanadium flow batteries"
+      },
+      {
+        "category": "Industry",
+        "description": "catalysts"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/23"
+  },
+  {
+    "atomicNumber": 24,
+    "symbol": "Cr",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "stainless steel"
+      },
+      {
+        "category": "Surface engineering",
+        "description": "chromium coatings"
+      },
+      {
+        "category": "Pigments",
+        "description": "selected chromium compounds"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/24"
+  },
+  {
+    "atomicNumber": 25,
+    "symbol": "Mn",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "steelmaking"
+      },
+      {
+        "category": "Energy",
+        "description": "manganese-based battery cathodes"
+      },
+      {
+        "category": "Chemical industry",
+        "description": "manganese dioxide and permanganate"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/25"
+  },
+  {
+    "atomicNumber": 26,
+    "symbol": "Fe",
+    "applications": [
+      {
+        "category": "Construction",
+        "description": "structural steel"
+      },
+      {
+        "category": "Transport",
+        "description": "vehicles and rails"
+      },
+      {
+        "category": "Manufacturing",
+        "description": "machinery and tools"
+      },
+      {
+        "category": "Biology",
+        "description": "iron compounds in nutrition"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/26"
+  },
+  {
+    "atomicNumber": 27,
+    "symbol": "Co",
+    "applications": [
+      {
+        "category": "Energy",
+        "description": "rechargeable battery materials"
+      },
+      {
+        "category": "Aerospace",
+        "description": "superalloys"
+      },
+      {
+        "category": "Materials",
+        "description": "permanent magnets"
+      },
+      {
+        "category": "Pigments",
+        "description": "cobalt compounds"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/27"
+  },
+  {
+    "atomicNumber": 28,
+    "symbol": "Ni",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "stainless steel and superalloys"
+      },
+      {
+        "category": "Energy",
+        "description": "battery electrodes"
+      },
+      {
+        "category": "Industry",
+        "description": "hydrogenation catalysts"
+      },
+      {
+        "category": "Surface engineering",
+        "description": "plating"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/28"
+  },
+  {
+    "atomicNumber": 29,
+    "symbol": "Cu",
+    "applications": [
+      {
+        "category": "Electrical",
+        "description": "wiring and motors"
+      },
+      {
+        "category": "Construction",
+        "description": "plumbing and roofing"
+      },
+      {
+        "category": "Electronics",
+        "description": "printed circuit boards"
+      },
+      {
+        "category": "Materials",
+        "description": "brass and bronze"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/29"
+  },
+  {
+    "atomicNumber": 30,
+    "symbol": "Zn",
+    "applications": [
+      {
+        "category": "Construction",
+        "description": "galvanized steel"
+      },
+      {
+        "category": "Energy",
+        "description": "zinc batteries"
+      },
+      {
+        "category": "Materials",
+        "description": "die casting and brass"
+      },
+      {
+        "category": "Medicine",
+        "description": "zinc oxide products"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/30"
+  },
+  {
+    "atomicNumber": 31,
+    "symbol": "Ga",
+    "applications": [
+      {
+        "category": "Electronics",
+        "description": "gallium arsenide and gallium nitride devices"
+      },
+      {
+        "category": "Lighting",
+        "description": "LEDs"
+      },
+      {
+        "category": "Communications",
+        "description": "high-frequency semiconductor components"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/31"
+  },
+  {
+    "atomicNumber": 32,
+    "symbol": "Ge",
+    "applications": [
+      {
+        "category": "Optics",
+        "description": "infrared lenses"
+      },
+      {
+        "category": "Communications",
+        "description": "optical fibre materials"
+      },
+      {
+        "category": "Electronics",
+        "description": "semiconductor devices"
+      },
+      {
+        "category": "Energy",
+        "description": "specialized solar cells"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/32"
+  },
+  {
+    "atomicNumber": 33,
+    "symbol": "As",
+    "applications": [
+      {
+        "category": "Electronics",
+        "description": "gallium arsenide semiconductors"
+      },
+      {
+        "category": "Materials",
+        "description": "specialty alloys"
+      },
+      {
+        "category": "Medicine",
+        "description": "arsenic trioxide in specific supervised treatments"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/33"
+  },
+  {
+    "atomicNumber": 34,
+    "symbol": "Se",
+    "applications": [
+      {
+        "category": "Electronics",
+        "description": "photodetectors"
+      },
+      {
+        "category": "Energy",
+        "description": "thin-film solar cells"
+      },
+      {
+        "category": "Glass",
+        "description": "colouring and decolouring"
+      },
+      {
+        "category": "Nutrition",
+        "description": "selenium compounds in trace amounts"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/34"
+  },
+  {
+    "atomicNumber": 35,
+    "symbol": "Br",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "selected brominated flame retardants"
+      },
+      {
+        "category": "Photography",
+        "description": "silver bromide"
+      },
+      {
+        "category": "Industry",
+        "description": "bromide brines"
+      },
+      {
+        "category": "Medicine",
+        "description": "selected brominated pharmaceuticals"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/35"
+  },
+  {
+    "atomicNumber": 36,
+    "symbol": "Kr",
+    "applications": [
+      {
+        "category": "Lighting",
+        "description": "specialty lamps"
+      },
+      {
+        "category": "Optics",
+        "description": "excimer lasers"
+      },
+      {
+        "category": "Construction",
+        "description": "insulating window gas"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/36"
+  },
+  {
+    "atomicNumber": 37,
+    "symbol": "Rb",
+    "applications": [
+      {
+        "category": "Science",
+        "description": "atomic clocks and frequency standards"
+      },
+      {
+        "category": "Research",
+        "description": "laser-cooled atoms"
+      },
+      {
+        "category": "Electronics",
+        "description": "specialty photocathodes"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/37"
+  },
+  {
+    "atomicNumber": 38,
+    "symbol": "Sr",
+    "applications": [
+      {
+        "category": "Lighting",
+        "description": "red-colour pyrotechnic compounds"
+      },
+      {
+        "category": "Materials",
+        "description": "ferrite magnets"
+      },
+      {
+        "category": "Medicine",
+        "description": "strontium-89 in selected radiotherapy contexts"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/38"
+  },
+  {
+    "atomicNumber": 39,
+    "symbol": "Y",
+    "applications": [
+      {
+        "category": "Lighting",
+        "description": "phosphors"
+      },
+      {
+        "category": "Optics",
+        "description": "yttrium aluminium garnet lasers"
+      },
+      {
+        "category": "Materials",
+        "description": "stabilized zirconia ceramics"
+      },
+      {
+        "category": "Medicine",
+        "description": "yttrium-90 radiotherapy"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/39"
+  },
+  {
+    "atomicNumber": 40,
+    "symbol": "Zr",
+    "applications": [
+      {
+        "category": "Energy",
+        "description": "nuclear reactor cladding"
+      },
+      {
+        "category": "Materials",
+        "description": "zirconia ceramics"
+      },
+      {
+        "category": "Chemical industry",
+        "description": "corrosion-resistant equipment"
+      },
+      {
+        "category": "Dentistry",
+        "description": "zirconia restorations"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/40"
+  },
+  {
+    "atomicNumber": 41,
+    "symbol": "Nb",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "high-strength steels"
+      },
+      {
+        "category": "Science",
+        "description": "superconducting magnets"
+      },
+      {
+        "category": "Electronics",
+        "description": "specialty superconducting devices"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/41"
+  },
+  {
+    "atomicNumber": 42,
+    "symbol": "Mo",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "alloy steels and high-temperature components"
+      },
+      {
+        "category": "Industry",
+        "description": "catalysts"
+      },
+      {
+        "category": "Lubrication",
+        "description": "molybdenum disulfide"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/42"
+  },
+  {
+    "atomicNumber": 43,
+    "symbol": "Tc",
+    "applications": [
+      {
+        "category": "Medicine",
+        "description": "technetium-99m diagnostic imaging"
+      },
+      {
+        "category": "Science",
+        "description": "radiotracer and coordination chemistry research"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/43"
+  },
+  {
+    "atomicNumber": 44,
+    "symbol": "Ru",
+    "applications": [
+      {
+        "category": "Industry",
+        "description": "chemical catalysts"
+      },
+      {
+        "category": "Electronics",
+        "description": "thin-film resistors and contacts"
+      },
+      {
+        "category": "Materials",
+        "description": "platinum-group alloys"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/44"
+  },
+  {
+    "atomicNumber": 45,
+    "symbol": "Rh",
+    "applications": [
+      {
+        "category": "Transport",
+        "description": "catalytic converters"
+      },
+      {
+        "category": "Optics",
+        "description": "reflective coatings"
+      },
+      {
+        "category": "Industry",
+        "description": "chemical catalysts and specialty electrical contacts"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/45"
+  },
+  {
+    "atomicNumber": 46,
+    "symbol": "Pd",
+    "applications": [
+      {
+        "category": "Transport",
+        "description": "catalytic converters"
+      },
+      {
+        "category": "Industry",
+        "description": "hydrogenation catalysts"
+      },
+      {
+        "category": "Electronics",
+        "description": "components and contacts"
+      },
+      {
+        "category": "Materials",
+        "description": "hydrogen purification membranes"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/46"
+  },
+  {
+    "atomicNumber": 47,
+    "symbol": "Ag",
+    "applications": [
+      {
+        "category": "Electronics",
+        "description": "conductive contacts and pastes"
+      },
+      {
+        "category": "Energy",
+        "description": "solar-cell metallization"
+      },
+      {
+        "category": "Everyday",
+        "description": "jewellery and silverware"
+      },
+      {
+        "category": "Medicine",
+        "description": "selected antimicrobial silver compounds"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/47"
+  },
+  {
+    "atomicNumber": 48,
+    "symbol": "Cd",
+    "applications": [
+      {
+        "category": "Energy",
+        "description": "specialized nickel-cadmium batteries and cadmium telluride solar cells"
+      },
+      {
+        "category": "Materials",
+        "description": "regulated specialty coatings and pigments"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/48"
+  },
+  {
+    "atomicNumber": 49,
+    "symbol": "In",
+    "applications": [
+      {
+        "category": "Electronics",
+        "description": "indium tin oxide transparent electrodes"
+      },
+      {
+        "category": "Materials",
+        "description": "low-melting solders"
+      },
+      {
+        "category": "Semiconductors",
+        "description": "indium compounds"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/49"
+  },
+  {
+    "atomicNumber": 50,
+    "symbol": "Sn",
+    "applications": [
+      {
+        "category": "Electronics",
+        "description": "solder"
+      },
+      {
+        "category": "Packaging",
+        "description": "tinplate coatings"
+      },
+      {
+        "category": "Materials",
+        "description": "bronze and other alloys"
+      },
+      {
+        "category": "Chemistry",
+        "description": "tin compounds"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/50"
+  },
+  {
+    "atomicNumber": 51,
+    "symbol": "Sb",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "flame-retardant formulations (antimony compounds)"
+      },
+      {
+        "category": "Alloys",
+        "description": "lead hardening"
+      },
+      {
+        "category": "Electronics",
+        "description": "antimonide semiconductors"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/51"
+  },
+  {
+    "atomicNumber": 52,
+    "symbol": "Te",
+    "applications": [
+      {
+        "category": "Energy",
+        "description": "cadmium telluride solar cells"
+      },
+      {
+        "category": "Electronics",
+        "description": "thermoelectric materials"
+      },
+      {
+        "category": "Materials",
+        "description": "specialty alloys"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/52"
+  },
+  {
+    "atomicNumber": 53,
+    "symbol": "I",
+    "applications": [
+      {
+        "category": "Medicine",
+        "description": "iodinated contrast agents and radioiodine"
+      },
+      {
+        "category": "Nutrition",
+        "description": "iodized salt"
+      },
+      {
+        "category": "Hygiene",
+        "description": "iodine-based antiseptics"
+      },
+      {
+        "category": "Industry",
+        "description": "chemical reagents"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/53"
+  },
+  {
+    "atomicNumber": 54,
+    "symbol": "Xe",
+    "applications": [
+      {
+        "category": "Lighting",
+        "description": "high-intensity lamps"
+      },
+      {
+        "category": "Medicine",
+        "description": "specialized anaesthesia and imaging research"
+      },
+      {
+        "category": "Aerospace",
+        "description": "ion propulsion"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/54"
+  },
+  {
+    "atomicNumber": 55,
+    "symbol": "Cs",
+    "applications": [
+      {
+        "category": "Science",
+        "description": "caesium atomic clocks"
+      },
+      {
+        "category": "Industry",
+        "description": "caesium formate drilling fluids"
+      },
+      {
+        "category": "Electronics",
+        "description": "specialty photoelectric devices"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/55"
+  },
+  {
+    "atomicNumber": 56,
+    "symbol": "Ba",
+    "applications": [
+      {
+        "category": "Medicine",
+        "description": "barium sulfate contrast imaging"
+      },
+      {
+        "category": "Industry",
+        "description": "barite drilling fluids"
+      },
+      {
+        "category": "Electronics",
+        "description": "barium titanate ceramics"
+      },
+      {
+        "category": "Materials",
+        "description": "specialty glass"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/56"
+  },
+  {
+    "atomicNumber": 57,
+    "symbol": "La",
+    "applications": [
+      {
+        "category": "Optics",
+        "description": "high-index glass"
+      },
+      {
+        "category": "Energy",
+        "description": "nickel-metal hydride batteries"
+      },
+      {
+        "category": "Industry",
+        "description": "petroleum cracking catalysts"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/57"
+  },
+  {
+    "atomicNumber": 58,
+    "symbol": "Ce",
+    "applications": [
+      {
+        "category": "Industry",
+        "description": "automotive and refining catalysts"
+      },
+      {
+        "category": "Glass",
+        "description": "cerium oxide polishing"
+      },
+      {
+        "category": "Materials",
+        "description": "specialty alloys"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/58"
+  },
+  {
+    "atomicNumber": 59,
+    "symbol": "Pr",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "rare-earth permanent magnets"
+      },
+      {
+        "category": "Glass",
+        "description": "coloured optical glass"
+      },
+      {
+        "category": "Industry",
+        "description": "specialty alloys"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/59"
+  },
+  {
+    "atomicNumber": 60,
+    "symbol": "Nd",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "powerful permanent magnets"
+      },
+      {
+        "category": "Optics",
+        "description": "neodymium-doped lasers"
+      },
+      {
+        "category": "Glass",
+        "description": "specialty filters"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/60"
+  },
+  {
+    "atomicNumber": 61,
+    "symbol": "Pm",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "radioactive isotope studies"
+      },
+      {
+        "category": "Specialized historical use",
+        "description": "radioisotope-powered devices and thickness gauges"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/61"
+  },
+  {
+    "atomicNumber": 62,
+    "symbol": "Sm",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "samarium-cobalt magnets"
+      },
+      {
+        "category": "Energy",
+        "description": "neutron-absorbing materials"
+      },
+      {
+        "category": "Medicine",
+        "description": "samarium-153 radiopharmaceuticals"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/62"
+  },
+  {
+    "atomicNumber": 63,
+    "symbol": "Eu",
+    "applications": [
+      {
+        "category": "Lighting",
+        "description": "red and blue phosphors"
+      },
+      {
+        "category": "Security",
+        "description": "luminescent marking compounds"
+      },
+      {
+        "category": "Science",
+        "description": "optical probes"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/63"
+  },
+  {
+    "atomicNumber": 64,
+    "symbol": "Gd",
+    "applications": [
+      {
+        "category": "Medicine",
+        "description": "selected MRI contrast chelates"
+      },
+      {
+        "category": "Energy",
+        "description": "neutron absorbers"
+      },
+      {
+        "category": "Research",
+        "description": "magnetic materials"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/64"
+  },
+  {
+    "atomicNumber": 65,
+    "symbol": "Tb",
+    "applications": [
+      {
+        "category": "Lighting",
+        "description": "green phosphors"
+      },
+      {
+        "category": "Materials",
+        "description": "magnetostrictive alloys"
+      },
+      {
+        "category": "Magnets",
+        "description": "rare-earth magnet additives"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/65"
+  },
+  {
+    "atomicNumber": 66,
+    "symbol": "Dy",
+    "applications": [
+      {
+        "category": "Materials",
+        "description": "high-temperature permanent magnets"
+      },
+      {
+        "category": "Energy",
+        "description": "neutron-absorbing materials"
+      },
+      {
+        "category": "Research",
+        "description": "magnetic compounds"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/66"
+  },
+  {
+    "atomicNumber": 67,
+    "symbol": "Ho",
+    "applications": [
+      {
+        "category": "Medicine",
+        "description": "holmium lasers"
+      },
+      {
+        "category": "Research",
+        "description": "magnetic materials"
+      },
+      {
+        "category": "Optics",
+        "description": "specialty filters"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/67"
+  },
+  {
+    "atomicNumber": 68,
+    "symbol": "Er",
+    "applications": [
+      {
+        "category": "Communications",
+        "description": "fibre-optic amplifiers"
+      },
+      {
+        "category": "Medicine",
+        "description": "erbium lasers"
+      },
+      {
+        "category": "Glass",
+        "description": "pink colourants"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/68"
+  },
+  {
+    "atomicNumber": 69,
+    "symbol": "Tm",
+    "applications": [
+      {
+        "category": "Optics",
+        "description": "thulium-doped lasers"
+      },
+      {
+        "category": "Science",
+        "description": "specialty radiation sources"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/69"
+  },
+  {
+    "atomicNumber": 70,
+    "symbol": "Yb",
+    "applications": [
+      {
+        "category": "Optics",
+        "description": "fibre lasers"
+      },
+      {
+        "category": "Science",
+        "description": "optical atomic clocks"
+      },
+      {
+        "category": "Materials",
+        "description": "specialty alloy research"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/70"
+  },
+  {
+    "atomicNumber": 71,
+    "symbol": "Lu",
+    "applications": [
+      {
+        "category": "Medicine",
+        "description": "lutetium-177 targeted radionuclide therapy"
+      },
+      {
+        "category": "Imaging",
+        "description": "lutetium-based scintillators"
+      },
+      {
+        "category": "Industry",
+        "description": "specialty catalysts"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/71"
+  },
+  {
+    "atomicNumber": 72,
+    "symbol": "Hf",
+    "applications": [
+      {
+        "category": "Energy",
+        "description": "reactor control materials"
+      },
+      {
+        "category": "Electronics",
+        "description": "hafnium oxide gate dielectrics"
+      },
+      {
+        "category": "Aerospace",
+        "description": "high-temperature alloys"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/72"
+  },
+  {
+    "atomicNumber": 73,
+    "symbol": "Ta",
+    "applications": [
+      {
+        "category": "Electronics",
+        "description": "capacitors"
+      },
+      {
+        "category": "Medicine",
+        "description": "implants"
+      },
+      {
+        "category": "Industry",
+        "description": "corrosion-resistant chemical equipment"
+      },
+      {
+        "category": "Materials",
+        "description": "superalloys"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/73"
+  },
+  {
+    "atomicNumber": 74,
+    "symbol": "W",
+    "applications": [
+      {
+        "category": "Manufacturing",
+        "description": "tungsten carbide cutting tools"
+      },
+      {
+        "category": "Industry",
+        "description": "high-temperature components"
+      },
+      {
+        "category": "Electrical",
+        "description": "electrodes and specialty filaments"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/74"
+  },
+  {
+    "atomicNumber": 75,
+    "symbol": "Re",
+    "applications": [
+      {
+        "category": "Aerospace",
+        "description": "turbine superalloys"
+      },
+      {
+        "category": "Industry",
+        "description": "petroleum refining catalysts"
+      },
+      {
+        "category": "Science",
+        "description": "high-temperature thermocouples"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/75"
+  },
+  {
+    "atomicNumber": 76,
+    "symbol": "Os",
+    "applications": [
+      {
+        "category": "Science",
+        "description": "osmium tetroxide microscopy staining"
+      },
+      {
+        "category": "Materials",
+        "description": "specialized hard platinum-group alloys"
+      },
+      {
+        "category": "Chemistry",
+        "description": "catalysts"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/76"
+  },
+  {
+    "atomicNumber": 77,
+    "symbol": "Ir",
+    "applications": [
+      {
+        "category": "Industry",
+        "description": "high-temperature crucibles and catalysts"
+      },
+      {
+        "category": "Electronics",
+        "description": "durable contacts"
+      },
+      {
+        "category": "Medicine",
+        "description": "iridium-192 brachytherapy"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/77"
+  },
+  {
+    "atomicNumber": 78,
+    "symbol": "Pt",
+    "applications": [
+      {
+        "category": "Transport",
+        "description": "catalytic converters"
+      },
+      {
+        "category": "Chemical industry",
+        "description": "catalysts"
+      },
+      {
+        "category": "Jewellery",
+        "description": "precious-metal products"
+      },
+      {
+        "category": "Medicine",
+        "description": "platinum-based anticancer compounds"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/78"
+  },
+  {
+    "atomicNumber": 79,
+    "symbol": "Au",
+    "applications": [
+      {
+        "category": "Jewellery",
+        "description": "ornaments"
+      },
+      {
+        "category": "Electronics",
+        "description": "corrosion-resistant contacts and bonding wires"
+      },
+      {
+        "category": "Finance",
+        "description": "bullion"
+      },
+      {
+        "category": "Medicine",
+        "description": "selected gold compounds and diagnostic research"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/79"
+  },
+  {
+    "atomicNumber": 80,
+    "symbol": "Hg",
+    "applications": [
+      {
+        "category": "Lighting",
+        "description": "fluorescent and discharge lamps (declining use)"
+      },
+      {
+        "category": "Science",
+        "description": "legacy measuring instruments"
+      },
+      {
+        "category": "Industry",
+        "description": "specialized regulated applications"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/80"
+  },
+  {
+    "atomicNumber": 81,
+    "symbol": "Tl",
+    "applications": [
+      {
+        "category": "Electronics",
+        "description": "specialty semiconductors"
+      },
+      {
+        "category": "Optics",
+        "description": "infrared materials"
+      },
+      {
+        "category": "Medicine",
+        "description": "thallium-201 diagnostic imaging"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/81"
+  },
+  {
+    "atomicNumber": 82,
+    "symbol": "Pb",
+    "applications": [
+      {
+        "category": "Energy",
+        "description": "lead-acid batteries"
+      },
+      {
+        "category": "Radiation protection",
+        "description": "shielding"
+      },
+      {
+        "category": "Industry",
+        "description": "regulated specialty alloys and weights"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/82"
+  },
+  {
+    "atomicNumber": 83,
+    "symbol": "Bi",
+    "applications": [
+      {
+        "category": "Medicine",
+        "description": "bismuth compounds for gastrointestinal treatment"
+      },
+      {
+        "category": "Materials",
+        "description": "low-melting alloys and lead-free substitutes"
+      },
+      {
+        "category": "Cosmetics",
+        "description": "selected pigments"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/83"
+  },
+  {
+    "atomicNumber": 84,
+    "symbol": "Po",
+    "applications": [
+      {
+        "category": "Specialized historical use",
+        "description": "static-control sources"
+      },
+      {
+        "category": "Research",
+        "description": "alpha-emitter studies"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/84"
+  },
+  {
+    "atomicNumber": 85,
+    "symbol": "At",
+    "applications": [
+      {
+        "category": "Research and investigational medicine",
+        "description": "astatine-211 targeted alpha therapy"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/85"
+  },
+  {
+    "atomicNumber": 86,
+    "symbol": "Rn",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "radioactive tracers and environmental radon studies"
+      },
+      {
+        "category": "Historical",
+        "description": "radiotherapy sources"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/86"
+  },
+  {
+    "atomicNumber": 87,
+    "symbol": "Fr",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "atomic spectroscopy and fundamental physics"
+      },
+      {
+        "category": "Availability",
+        "description": "No commercial applications"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/87"
+  },
+  {
+    "atomicNumber": 88,
+    "symbol": "Ra",
+    "applications": [
+      {
+        "category": "Historical",
+        "description": "radiotherapy and luminous paints"
+      },
+      {
+        "category": "Medicine",
+        "description": "radium-223 for selected cancer treatments"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/88"
+  },
+  {
+    "atomicNumber": 89,
+    "symbol": "Ac",
+    "applications": [
+      {
+        "category": "Medicine and research",
+        "description": "actinium-225 targeted alpha therapy"
+      },
+      {
+        "category": "Research",
+        "description": "isotope studies"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/89"
+  },
+  {
+    "atomicNumber": 90,
+    "symbol": "Th",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "nuclear fuel-cycle studies"
+      },
+      {
+        "category": "Materials",
+        "description": "specialty high-temperature compounds"
+      },
+      {
+        "category": "Historical",
+        "description": "gas mantles"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/90"
+  },
+  {
+    "atomicNumber": 91,
+    "symbol": "Pa",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "actinide chemistry and geological isotope studies"
+      },
+      {
+        "category": "Availability",
+        "description": "No commercial applications"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/91"
+  },
+  {
+    "atomicNumber": 92,
+    "symbol": "U",
+    "applications": [
+      {
+        "category": "Energy",
+        "description": "nuclear reactor fuel"
+      },
+      {
+        "category": "Science",
+        "description": "geological dating and isotope studies"
+      },
+      {
+        "category": "Specialized materials",
+        "description": "radiation shielding"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/92"
+  },
+  {
+    "atomicNumber": 93,
+    "symbol": "Np",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "actinide chemistry and isotope studies"
+      },
+      {
+        "category": "Availability",
+        "description": "Specialized nuclear research"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/93"
+  },
+  {
+    "atomicNumber": 94,
+    "symbol": "Pu",
+    "applications": [
+      {
+        "category": "Energy",
+        "description": "radioisotope power systems using plutonium-238"
+      },
+      {
+        "category": "Nuclear energy",
+        "description": "regulated reactor fuel"
+      },
+      {
+        "category": "Science",
+        "description": "actinide research"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/94"
+  },
+  {
+    "atomicNumber": 95,
+    "symbol": "Am",
+    "applications": [
+      {
+        "category": "Safety",
+        "description": "americium-241 ionization smoke detectors"
+      },
+      {
+        "category": "Industry",
+        "description": "specialized measurement sources"
+      },
+      {
+        "category": "Research",
+        "description": "isotope studies"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/95"
+  },
+  {
+    "atomicNumber": 96,
+    "symbol": "Cm",
+    "applications": [
+      {
+        "category": "Science",
+        "description": "alpha-particle spectroscopy instruments"
+      },
+      {
+        "category": "Research",
+        "description": "actinide chemistry"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/96"
+  },
+  {
+    "atomicNumber": 97,
+    "symbol": "Bk",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "synthesis and study of heavier elements"
+      },
+      {
+        "category": "Availability",
+        "description": "No commercial applications"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/97"
+  },
+  {
+    "atomicNumber": 98,
+    "symbol": "Cf",
+    "applications": [
+      {
+        "category": "Industry and science",
+        "description": "californium-252 neutron sources for specialized measurement and research"
+      }
+    ],
+    "scope": "Examples include uses of the element, its compounds, alloys or specific isotopes",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/98"
+  },
+  {
+    "atomicNumber": 99,
+    "symbol": "Es",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "actinide chemistry and heavy-element studies"
+      },
+      {
+        "category": "Availability",
+        "description": "No commercial applications"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/99"
+  },
+  {
+    "atomicNumber": 100,
+    "symbol": "Fm",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "nuclear and actinide chemistry"
+      },
+      {
+        "category": "Availability",
+        "description": "No commercial applications"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/100"
+  },
+  {
+    "atomicNumber": 101,
+    "symbol": "Md",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "actinide chemistry and nuclear properties"
+      },
+      {
+        "category": "Availability",
+        "description": "No commercial applications"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/101"
+  },
+  {
+    "atomicNumber": 102,
+    "symbol": "No",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "atomic and nuclear properties"
+      },
+      {
+        "category": "Availability",
+        "description": "No commercial applications"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/102"
+  },
+  {
+    "atomicNumber": 103,
+    "symbol": "Lr",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "actinide chemistry and atomic structure"
+      },
+      {
+        "category": "Availability",
+        "description": "No commercial applications"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/103"
+  },
+  {
+    "atomicNumber": 104,
+    "symbol": "Rf",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "group 4 chemistry and superheavy nuclei"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/104"
+  },
+  {
+    "atomicNumber": 105,
+    "symbol": "Db",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "group 5 chemistry and superheavy nuclei"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/105"
+  },
+  {
+    "atomicNumber": 106,
+    "symbol": "Sg",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "group 6 chemistry and superheavy nuclei"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/106"
+  },
+  {
+    "atomicNumber": 107,
+    "symbol": "Bh",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "group 7 chemistry and superheavy nuclei"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/107"
+  },
+  {
+    "atomicNumber": 108,
+    "symbol": "Hs",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "group 8 chemistry and superheavy nuclei"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/108"
+  },
+  {
+    "atomicNumber": 109,
+    "symbol": "Mt",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "nuclear decay and predicted chemistry"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/109"
+  },
+  {
+    "atomicNumber": 110,
+    "symbol": "Ds",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "nuclear decay and predicted chemistry"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/110"
+  },
+  {
+    "atomicNumber": 111,
+    "symbol": "Rg",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "nuclear decay and predicted chemistry"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/111"
+  },
+  {
+    "atomicNumber": 112,
+    "symbol": "Cn",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "volatility, chemical behaviour and nuclear properties"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/112"
+  },
+  {
+    "atomicNumber": 113,
+    "symbol": "Nh",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "atomic and nuclear properties"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/113"
+  },
+  {
+    "atomicNumber": 114,
+    "symbol": "Fl",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "relativistic chemistry and nuclear properties"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/114"
+  },
+  {
+    "atomicNumber": 115,
+    "symbol": "Mc",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "nuclear properties and decay"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/115"
+  },
+  {
+    "atomicNumber": 116,
+    "symbol": "Lv",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "nuclear properties and decay"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/116"
+  },
+  {
+    "atomicNumber": 117,
+    "symbol": "Ts",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "nuclear properties and predicted halogen chemistry"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/117"
+  },
+  {
+    "atomicNumber": 118,
+    "symbol": "Og",
+    "applications": [
+      {
+        "category": "Research",
+        "description": "nuclear properties and predicted relativistic electronic behaviour"
+      }
+    ],
+    "scope": "Research only; no established commercial applications",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/element/118"
+  }
+]
