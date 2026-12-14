@@ -1,0 +1,477 @@
+[
+  {
+    "formula": "H₂O",
+    "name": "Water",
+    "elements": [
+      "H",
+      "O"
+    ],
+    "mp": 0,
+    "bp": 100,
+    "atoms": [
+      [
+        "O",
+        0,
+        0,
+        0
+      ],
+      [
+        "H",
+        -0.79,
+        0.61,
+        0
+      ],
+      [
+        "H",
+        0.79,
+        0.61,
+        0
+      ]
+    ],
+    "bonds": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ]
+    ],
+    "note": "Bent"
+  },
+  {
+    "formula": "CO₂",
+    "name": "Carbon dioxide",
+    "elements": [
+      "C",
+      "O"
+    ],
+    "mp": null,
+    "bp": null,
+    "atoms": [
+      [
+        "C",
+        0,
+        0,
+        0
+      ],
+      [
+        "O",
+        -1.16,
+        0,
+        0
+      ],
+      [
+        "O",
+        1.16,
+        0,
+        0
+      ]
+    ],
+    "bonds": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "note": "Linear; sublimes at approximately −78.5 °C at 1 atm"
+  },
+  {
+    "formula": "CH₄",
+    "name": "Methane",
+    "elements": [
+      "C",
+      "H"
+    ],
+    "mp": -182.5,
+    "bp": -161.5,
+    "atoms": [
+      [
+        "C",
+        0,
+        0,
+        0
+      ],
+      [
+        "H",
+        0.63,
+        0.63,
+        0.63
+      ],
+      [
+        "H",
+        -0.63,
+        -0.63,
+        0.63
+      ],
+      [
+        "H",
+        -0.63,
+        0.63,
+        -0.63
+      ],
+      [
+        "H",
+        0.63,
+        -0.63,
+        -0.63
+      ]
+    ],
+    "bonds": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        4,
+        1
+      ]
+    ],
+    "note": "Tetrahedral"
+  },
+  {
+    "formula": "NH₃",
+    "name": "Ammonia",
+    "elements": [
+      "N",
+      "H"
+    ],
+    "mp": -77.7,
+    "bp": -33.3,
+    "atoms": [
+      [
+        "N",
+        0,
+        0,
+        0.35
+      ],
+      [
+        "H",
+        0.95,
+        0,
+        0
+      ],
+      [
+        "H",
+        -0.475,
+        0.823,
+        0
+      ],
+      [
+        "H",
+        -0.475,
+        -0.823,
+        0
+      ]
+    ],
+    "bonds": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "note": "Trigonal pyramidal"
+  },
+  {
+    "formula": "NaCl",
+    "name": "Sodium chloride",
+    "elements": [
+      "Na",
+      "Cl"
+    ],
+    "mp": 801,
+    "bp": 1465,
+    "atoms": [],
+    "bonds": [],
+    "note": "Ionic crystal; no discrete molecules in solid"
+  },
+  {
+    "formula": "H₂O₂",
+    "name": "Hydrogen peroxide",
+    "elements": [
+      "H",
+      "O"
+    ],
+    "mp": -0.43,
+    "bp": null,
+    "atoms": [
+      [
+        "O",
+        -0.73,
+        0,
+        0
+      ],
+      [
+        "O",
+        0.73,
+        0,
+        0
+      ],
+      [
+        "H",
+        -1.05,
+        0.9,
+        0
+      ],
+      [
+        "H",
+        1.05,
+        -0.35,
+        0.83
+      ]
+    ],
+    "bonds": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        3,
+        1
+      ]
+    ],
+    "note": "Nonplanar; decomposes on heating"
+  },
+  {
+    "formula": "CO",
+    "name": "Carbon monoxide",
+    "elements": [
+      "C",
+      "O"
+    ],
+    "mp": -205,
+    "bp": -191.5,
+    "atoms": [
+      [
+        "C",
+        -0.56,
+        0,
+        0
+      ],
+      [
+        "O",
+        0.56,
+        0,
+        0
+      ]
+    ],
+    "bonds": [
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "note": "Linear"
+  },
+  {
+    "formula": "C₂H₆",
+    "name": "Ethane",
+    "elements": [
+      "C",
+      "H"
+    ],
+    "mp": -182.8,
+    "bp": -88.6,
+    "atoms": [
+      [
+        "C",
+        -0.77,
+        0,
+        0
+      ],
+      [
+        "C",
+        0.77,
+        0,
+        0
+      ],
+      [
+        "H",
+        -1.13,
+        1,
+        0
+      ],
+      [
+        "H",
+        -1.13,
+        -0.5,
+        0.866
+      ],
+      [
+        "H",
+        -1.13,
+        -0.5,
+        -0.866
+      ],
+      [
+        "H",
+        1.13,
+        -1,
+        0
+      ],
+      [
+        "H",
+        1.13,
+        0.5,
+        0.866
+      ],
+      [
+        "H",
+        1.13,
+        0.5,
+        -0.866
+      ]
+    ],
+    "bonds": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        1,
+        5,
+        1
+      ],
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        1,
+        7,
+        1
+      ]
+    ],
+    "note": "Staggered conformation"
+  },
+  {
+    "formula": "HCl",
+    "name": "Hydrogen chloride",
+    "elements": [
+      "H",
+      "Cl"
+    ],
+    "mp": -114.2,
+    "bp": -85.1,
+    "atoms": [
+      [
+        "H",
+        -0.64,
+        0,
+        0
+      ],
+      [
+        "Cl",
+        0.64,
+        0,
+        0
+      ]
+    ],
+    "bonds": [
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "note": "Linear"
+  },
+  {
+    "formula": "CaCO₃",
+    "name": "Calcium carbonate",
+    "elements": [
+      "Ca",
+      "C",
+      "O"
+    ],
+    "mp": null,
+    "bp": null,
+    "atoms": [],
+    "bonds": [],
+    "note": "Ionic crystal; decomposes before ordinary boiling"
+  },
+  {
+    "formula": "SiO₂",
+    "name": "Silicon dioxide",
+    "elements": [
+      "Si",
+      "O"
+    ],
+    "mp": 1713,
+    "bp": null,
+    "atoms": [],
+    "bonds": [],
+    "note": "Network solid; properties depend on form"
+  },
+  {
+    "formula": "C₂H₅OH",
+    "name": "Ethanol",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "mp": -114.1,
+    "bp": 78.37,
+    "atoms": [],
+    "bonds": [],
+    "note": "Molecular structure pending"
+  }
+]
