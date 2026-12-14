@@ -11,7 +11,10 @@
     "family": "Nonmetal",
     "state": "Gas",
     "mp": -259.16,
-    "bp": -252.87
+    "bp": -252.87,
+    "description": "The simplest atom, with one proton.",
+    "unique": "Hydrogen fuels stars through fusion.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/1"
   },
   {
     "s": "He",
@@ -25,7 +28,11 @@
     "family": "Noble gas",
     "state": "Gas",
     "mp": null,
-    "bp": -268.93
+    "bp": -268.93,
+    "description": "A light noble gas used in cryogenics.",
+    "unique": "It does not freeze at atmospheric pressure.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/2",
+    "mpStatus": "N/A at 1 atm"
   },
   {
     "s": "Li",
@@ -39,7 +46,10 @@
     "family": "Alkali metal",
     "state": "Solid",
     "mp": 180.5,
-    "bp": 1342
+    "bp": 1342,
+    "description": "A light alkali metal used in rechargeable batteries.",
+    "unique": "It is the least dense solid metal at room temperature.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/3"
   },
   {
     "s": "Be",
@@ -53,7 +63,10 @@
     "family": "Alkaline earth",
     "state": "Solid",
     "mp": 1287,
-    "bp": 2469
+    "bp": 2469,
+    "description": "A stiff lightweight metal used in specialist optics.",
+    "unique": "It transmits X-rays relatively well.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/4"
   },
   {
     "s": "B",
@@ -67,7 +80,10 @@
     "family": "Metalloid",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A metalloid found in borates.",
+    "unique": "Boron carbide is exceptionally hard.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/5"
   },
   {
     "s": "C",
@@ -81,7 +97,12 @@
     "family": "Nonmetal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "The backbone of organic chemistry.",
+    "unique": "Diamond and graphite contain the same element but have very different structures.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/6",
+    "mpStatus": "Sublimes at 1 atm",
+    "bpStatus": "N/A at 1 atm"
   },
   {
     "s": "N",
@@ -95,7 +116,10 @@
     "family": "Nonmetal",
     "state": "Gas",
     "mp": -210,
-    "bp": -195.79
+    "bp": -195.79,
+    "description": "A major component of air.",
+    "unique": "Its molecular triple bond makes nitrogen gas relatively inert.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/7"
   },
   {
     "s": "O",
@@ -109,7 +133,10 @@
     "family": "Nonmetal",
     "state": "Gas",
     "mp": -218.79,
-    "bp": -182.95
+    "bp": -182.95,
+    "description": "A reactive nonmetal essential to aerobic respiration.",
+    "unique": "Ozone is a three-atom allotrope.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/8"
   },
   {
     "s": "F",
@@ -123,7 +150,10 @@
     "family": "Halogen",
     "state": "Gas",
     "mp": -219.67,
-    "bp": -188.11
+    "bp": -188.11,
+    "description": "A highly reactive halogen.",
+    "unique": "It has the highest Pauling electronegativity.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/9"
   },
   {
     "s": "Ne",
@@ -137,7 +167,10 @@
     "family": "Noble gas",
     "state": "Gas",
     "mp": -248.59,
-    "bp": -246.05
+    "bp": -246.05,
+    "description": "A noble gas used in discharge lighting.",
+    "unique": "Pure neon glows reddish orange.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/10"
   },
   {
     "s": "Na",
@@ -151,7 +184,10 @@
     "family": "Alkali metal",
     "state": "Solid",
     "mp": 97.79,
-    "bp": 882.94
+    "bp": 882.94,
+    "description": "An alkali metal found in salts.",
+    "unique": "Sodium ions help transmit nerve signals.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/11"
   },
   {
     "s": "Mg",
@@ -165,7 +201,10 @@
     "family": "Alkaline earth",
     "state": "Solid",
     "mp": 650,
-    "bp": 1091
+    "bp": 1091,
+    "description": "A lightweight metal central to chlorophyll.",
+    "unique": "Its burning metal emits brilliant white light.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/12"
   },
   {
     "s": "Al",
@@ -179,7 +218,10 @@
     "family": "Post-transition metal",
     "state": "Solid",
     "mp": 660.32,
-    "bp": 2519
+    "bp": 2519,
+    "description": "A lightweight structural metal.",
+    "unique": "Its thin oxide coating helps resist corrosion.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/13"
   },
   {
     "s": "Si",
@@ -193,7 +235,10 @@
     "family": "Metalloid",
     "state": "Solid",
     "mp": 1414,
-    "bp": 3265
+    "bp": 3265,
+    "description": "A metalloid abundant in silicate minerals.",
+    "unique": "It is central to semiconductor technology.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/14"
   },
   {
     "s": "P",
@@ -207,7 +252,10 @@
     "family": "Nonmetal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A nonmetal essential to DNA and energy metabolism.",
+    "unique": "It has several very different allotropes.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/15"
   },
   {
     "s": "S",
@@ -221,7 +269,10 @@
     "family": "Nonmetal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A nonmetal found in minerals and proteins.",
+    "unique": "Elemental sulfur commonly forms eight-atom rings.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/16"
   },
   {
     "s": "Cl",
@@ -235,7 +286,10 @@
     "family": "Halogen",
     "state": "Gas",
     "mp": -101.5,
-    "bp": -34.04
+    "bp": -34.04,
+    "description": "A reactive halogen found in chloride salts.",
+    "unique": "Chlorine compounds are important in water treatment.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/17"
   },
   {
     "s": "Ar",
@@ -249,7 +303,10 @@
     "family": "Noble gas",
     "state": "Gas",
     "mp": -189.34,
-    "bp": -185.85
+    "bp": -185.85,
+    "description": "A noble gas in air.",
+    "unique": "Its low reactivity makes it useful as a welding shield.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/18"
   },
   {
     "s": "K",
@@ -263,7 +320,10 @@
     "family": "Alkali metal",
     "state": "Solid",
     "mp": 63.38,
-    "bp": 759
+    "bp": 759,
+    "description": "An alkali metal essential to cells.",
+    "unique": "Potassium ions regulate electrical activity in nerves.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/19"
   },
   {
     "s": "Ca",
@@ -277,7 +337,10 @@
     "family": "Alkaline earth",
     "state": "Solid",
     "mp": 842,
-    "bp": 1484
+    "bp": 1484,
+    "description": "An alkaline earth metal found in limestone.",
+    "unique": "Calcium compounds give bones their rigidity.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/20"
   },
   {
     "s": "Sc",
@@ -291,7 +354,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A transition metal used in specialist aluminium alloys.",
+    "unique": "Its additions can refine alloy grain structure.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/21"
   },
   {
     "s": "Ti",
@@ -305,7 +371,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": 1668,
-    "bp": 3287
+    "bp": 3287,
+    "description": "A strong corrosion-resistant metal.",
+    "unique": "Titanium oxide helps protect its surface.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/22"
   },
   {
     "s": "V",
@@ -319,7 +388,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A transition metal used in steel.",
+    "unique": "Multiple oxidation states make it useful in flow batteries.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/23"
   },
   {
     "s": "Cr",
@@ -333,7 +405,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": 1907,
-    "bp": 2671
+    "bp": 2671,
+    "description": "A hard transition metal.",
+    "unique": "Chromium oxide helps stainless steel resist corrosion.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/24"
   },
   {
     "s": "Mn",
@@ -347,7 +422,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": 1246,
-    "bp": 2061
+    "bp": 2061,
+    "description": "A transition metal important in steelmaking.",
+    "unique": "Its compounds exhibit many oxidation states.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/25"
   },
   {
     "s": "Fe",
@@ -361,7 +439,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": 1538,
-    "bp": 2862
+    "bp": 2862,
+    "description": "A structural metal central to steel.",
+    "unique": "Iron in haemoglobin helps transport oxygen.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/26"
   },
   {
     "s": "Co",
@@ -375,7 +456,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": 1495,
-    "bp": 2927
+    "bp": 2927,
+    "description": "A transition metal used in magnets and batteries.",
+    "unique": "It is part of vitamin B12.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/27"
   },
   {
     "s": "Ni",
@@ -389,7 +473,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": 1455,
-    "bp": 2913
+    "bp": 2913,
+    "description": "A corrosion-resistant transition metal.",
+    "unique": "Nickel is important in superalloys and catalysts.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/28"
   },
   {
     "s": "Cu",
@@ -403,7 +490,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": 1084.62,
-    "bp": 2562
+    "bp": 2562,
+    "description": "A reddish conducting metal.",
+    "unique": "It combines high electrical conductivity with practical workability.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/29"
   },
   {
     "s": "Zn",
@@ -417,7 +507,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": 419.53,
-    "bp": 907
+    "bp": 907,
+    "description": "A metal used to protect steel.",
+    "unique": "Galvanised coatings can sacrificially corrode before iron.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/30"
   },
   {
     "s": "Ga",
@@ -431,7 +524,10 @@
     "family": "Post-transition metal",
     "state": "Solid",
     "mp": 29.76,
-    "bp": 2204
+    "bp": 2204,
+    "description": "A soft metal used in semiconductors.",
+    "unique": "Its melting point is close to human body temperature.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/31"
   },
   {
     "s": "Ge",
@@ -445,7 +541,10 @@
     "family": "Metalloid",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A semiconductor metalloid.",
+    "unique": "Germanium optics can transmit infrared light.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/32"
   },
   {
     "s": "As",
@@ -459,7 +558,10 @@
     "family": "Metalloid",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A toxic metalloid found in minerals.",
+    "unique": "Gallium arsenide is a useful semiconductor.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/33"
   },
   {
     "s": "Se",
@@ -473,7 +575,10 @@
     "family": "Nonmetal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A nonmetal with important biological roles in trace amounts.",
+    "unique": "Some forms exhibit photoconductivity.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/34"
   },
   {
     "s": "Br",
@@ -487,7 +592,10 @@
     "family": "Halogen",
     "state": "Liquid",
     "mp": -7.2,
-    "bp": 58.8
+    "bp": 58.8,
+    "description": "A reddish-brown halogen.",
+    "unique": "It is the only elemental nonmetal liquid at ordinary room temperature.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/35"
   },
   {
     "s": "Kr",
@@ -501,7 +609,10 @@
     "family": "Noble gas",
     "state": "Gas",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A noble gas used in specialist lighting.",
+    "unique": "Krypton-86 once defined the metre.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/36"
   },
   {
     "s": "Rb",
@@ -515,7 +626,10 @@
     "family": "Alkali metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A reactive alkali metal.",
+    "unique": "Rubidium atomic transitions are used in frequency standards.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/37"
   },
   {
     "s": "Sr",
@@ -529,7 +643,10 @@
     "family": "Alkaline earth",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "An alkaline earth metal.",
+    "unique": "Its salts produce red colours in fireworks.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/38"
   },
   {
     "s": "Y",
@@ -543,7 +660,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A metal associated with rare-earth minerals.",
+    "unique": "Yttrium compounds are used in phosphors and lasers.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/39"
   },
   {
     "s": "Zr",
@@ -557,7 +677,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A corrosion-resistant metal.",
+    "unique": "Its low neutron absorption makes suitable alloys useful in reactors.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/40"
   },
   {
     "s": "Nb",
@@ -571,7 +694,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A transition metal used in alloys.",
+    "unique": "Niobium-based superconductors enable powerful magnets.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/41"
   },
   {
     "s": "Mo",
@@ -585,7 +711,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A refractory metal.",
+    "unique": "Molybdenum is part of enzymes involved in nitrogen metabolism.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/42"
   },
   {
     "s": "Tc",
@@ -599,7 +728,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A radioactive transition metal.",
+    "unique": "Technetium was the first element produced artificially and identified as such.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/43"
   },
   {
     "s": "Ru",
@@ -613,7 +745,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A platinum-group metal.",
+    "unique": "Ruthenium compounds are valuable catalysts.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/44"
   },
   {
     "s": "Rh",
@@ -627,7 +762,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A platinum-group metal.",
+    "unique": "Rhodium is used in automotive catalytic converters.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/45"
   },
   {
     "s": "Pd",
@@ -641,7 +779,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A platinum-group metal.",
+    "unique": "Palladium can absorb substantial amounts of hydrogen.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/46"
   },
   {
     "s": "Ag",
@@ -655,7 +796,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": 961.78,
-    "bp": 2162
+    "bp": 2162,
+    "description": "A precious metal.",
+    "unique": "Silver has the highest electrical conductivity among pure metals at room temperature.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/47"
   },
   {
     "s": "Cd",
@@ -669,7 +813,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A toxic metal formerly common in rechargeable batteries.",
+    "unique": "Cadmium compounds can form bright pigments.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/48"
   },
   {
     "s": "In",
@@ -683,7 +830,10 @@
     "family": "Post-transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A soft metal.",
+    "unique": "Indium tin oxide is widely used in transparent conducting coatings.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/49"
   },
   {
     "s": "Sn",
@@ -697,7 +847,10 @@
     "family": "Post-transition metal",
     "state": "Solid",
     "mp": 231.93,
-    "bp": 2602
+    "bp": 2602,
+    "description": "A metal used in solder and coatings.",
+    "unique": "Tin can transform between metallic and nonmetallic allotropes.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/50"
   },
   {
     "s": "Sb",
@@ -711,7 +864,10 @@
     "family": "Metalloid",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A metalloid used in alloys and flame-retardant systems.",
+    "unique": "Its symbol comes from stibium.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/51"
   },
   {
     "s": "Te",
@@ -725,7 +881,10 @@
     "family": "Metalloid",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A metalloid used in thermoelectric materials.",
+    "unique": "Cadmium telluride is used in solar cells.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/52"
   },
   {
     "s": "I",
@@ -739,7 +898,10 @@
     "family": "Halogen",
     "state": "Solid",
     "mp": 113.7,
-    "bp": 184.3
+    "bp": 184.3,
+    "description": "A halogen essential to thyroid hormones.",
+    "unique": "Solid iodine produces violet vapour.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/53"
   },
   {
     "s": "Xe",
@@ -753,7 +915,10 @@
     "family": "Noble gas",
     "state": "Gas",
     "mp": -111.75,
-    "bp": -108.1
+    "bp": -108.1,
+    "description": "A heavy noble gas.",
+    "unique": "Xenon forms stable compounds despite its noble-gas classification.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/54"
   },
   {
     "s": "Cs",
@@ -767,7 +932,10 @@
     "family": "Alkali metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A highly reactive alkali metal.",
+    "unique": "The caesium-133 transition defines the SI second.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/55"
   },
   {
     "s": "Ba",
@@ -781,7 +949,10 @@
     "family": "Alkaline earth",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "An alkaline earth metal.",
+    "unique": "Insoluble barium sulfate is used as a radiographic contrast material.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/56"
   },
   {
     "s": "La",
@@ -795,7 +966,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A rare-earth metal.",
+    "unique": "Lanthanum compounds are used in optical glass and catalysts.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/57"
   },
   {
     "s": "Ce",
@@ -809,7 +983,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A rare-earth metal.",
+    "unique": "Cerium oxide is important in glass polishing and oxygen-storage catalysts.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/58"
   },
   {
     "s": "Pr",
@@ -823,7 +1000,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A rare-earth metal.",
+    "unique": "Praseodymium compounds can colour glass and contribute to strong magnets.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/59"
   },
   {
     "s": "Nd",
@@ -837,7 +1017,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A rare-earth metal.",
+    "unique": "Neodymium-iron-boron magnets are exceptionally strong permanent magnets.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/60"
   },
   {
     "s": "Pm",
@@ -851,7 +1034,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A radioactive lanthanide.",
+    "unique": "It has no stable isotopes.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/61"
   },
   {
     "s": "Sm",
@@ -865,7 +1051,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A rare-earth metal.",
+    "unique": "Samarium-cobalt magnets retain useful performance at high temperatures.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/62"
   },
   {
     "s": "Eu",
@@ -879,7 +1068,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A rare-earth metal.",
+    "unique": "Europium compounds provide red and blue emission in phosphors.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/63"
   },
   {
     "s": "Gd",
@@ -893,7 +1085,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A rare-earth metal.",
+    "unique": "Certain gadolinium chelates are used in MRI contrast agents.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/64"
   },
   {
     "s": "Tb",
@@ -907,7 +1102,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A rare-earth metal.",
+    "unique": "Terbium compounds are important green phosphors.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/65"
   },
   {
     "s": "Dy",
@@ -921,7 +1119,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A rare-earth metal.",
+    "unique": "Dysprosium helps some permanent magnets resist demagnetisation at elevated temperatures.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/66"
   },
   {
     "s": "Ho",
@@ -935,7 +1136,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A rare-earth metal.",
+    "unique": "Holmium has a very large atomic magnetic moment.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/67"
   },
   {
     "s": "Er",
@@ -949,7 +1153,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A rare-earth metal.",
+    "unique": "Erbium-doped fibres amplify optical telecommunications signals.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/68"
   },
   {
     "s": "Tm",
@@ -963,7 +1170,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A scarce rare-earth metal.",
+    "unique": "Thulium-doped lasers operate in the near infrared.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/69"
   },
   {
     "s": "Yb",
@@ -977,7 +1187,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A rare-earth metal.",
+    "unique": "Ytterbium is important in fibre lasers and optical clocks.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/70"
   },
   {
     "s": "Lu",
@@ -991,7 +1204,10 @@
     "family": "Lanthanide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A dense rare-earth metal.",
+    "unique": "Lutetium-177 is used in targeted radionuclide therapy.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/71"
   },
   {
     "s": "Hf",
@@ -1005,7 +1221,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A refractory metal chemically similar to zirconium.",
+    "unique": "Hafnium absorbs neutrons strongly.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/72"
   },
   {
     "s": "Ta",
@@ -1019,7 +1238,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A corrosion-resistant refractory metal.",
+    "unique": "Tantalum oxide enables compact capacitors.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/73"
   },
   {
     "s": "W",
@@ -1033,7 +1255,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": 3422,
-    "bp": 5555
+    "bp": 5555,
+    "description": "A refractory metal.",
+    "unique": "Tungsten has the highest melting point of pure metals.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/74"
   },
   {
     "s": "Re",
@@ -1047,7 +1272,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A scarce refractory metal.",
+    "unique": "Rhenium improves high-temperature turbine superalloys.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/75"
   },
   {
     "s": "Os",
@@ -1061,7 +1289,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A platinum-group metal.",
+    "unique": "Osmium is among the densest naturally occurring elements.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/76"
   },
   {
     "s": "Ir",
@@ -1075,7 +1306,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A corrosion-resistant platinum-group metal.",
+    "unique": "Iridium enrichment marks the asteroid-impact boundary in geological strata.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/77"
   },
   {
     "s": "Pt",
@@ -1089,7 +1323,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A precious metal used in catalysts.",
+    "unique": "Platinum compounds include important anticancer medicines.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/78"
   },
   {
     "s": "Au",
@@ -1103,7 +1340,10 @@
     "family": "Transition metal",
     "state": "Solid",
     "mp": 1064.18,
-    "bp": 2856
+    "bp": 2856,
+    "description": "A precious yellow metal.",
+    "unique": "Relativistic electronic effects contribute to its distinctive colour.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/79"
   },
   {
     "s": "Hg",
@@ -1117,7 +1357,10 @@
     "family": "Transition metal",
     "state": "Liquid",
     "mp": -38.83,
-    "bp": 356.73
+    "bp": 356.73,
+    "description": "A toxic heavy metal.",
+    "unique": "Mercury is liquid at ordinary room temperature.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/80"
   },
   {
     "s": "Tl",
@@ -1131,7 +1374,10 @@
     "family": "Post-transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A highly toxic metal.",
+    "unique": "Thallium was named for the green spectral line that revealed it.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/81"
   },
   {
     "s": "Pb",
@@ -1145,7 +1391,10 @@
     "family": "Post-transition metal",
     "state": "Solid",
     "mp": 327.46,
-    "bp": 1749
+    "bp": 1749,
+    "description": "A dense toxic metal.",
+    "unique": "Lead has long been used for radiation shielding.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/82"
   },
   {
     "s": "Bi",
@@ -1159,7 +1408,10 @@
     "family": "Post-transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A heavy metal used in some medicines and alloys.",
+    "unique": "Bismuth expands when it solidifies.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/83"
   },
   {
     "s": "Po",
@@ -1173,7 +1425,10 @@
     "family": "Post-transition metal",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A radioactive element.",
+    "unique": "Polonium-210 is a powerful alpha emitter.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/84"
   },
   {
     "s": "At",
@@ -1187,7 +1442,10 @@
     "family": "Halogen",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "An extremely scarce radioactive halogen.",
+    "unique": "Astatine-211 is studied for targeted alpha therapy.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/85"
   },
   {
     "s": "Rn",
@@ -1201,7 +1459,10 @@
     "family": "Noble gas",
     "state": "Gas",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A radioactive noble gas.",
+    "unique": "Radon from geological materials can accumulate indoors.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/86"
   },
   {
     "s": "Fr",
@@ -1215,7 +1476,10 @@
     "family": "Alkali metal",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A rare radioactive alkali metal.",
+    "unique": "Its short-lived isotopes prevent bulk study.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/87"
   },
   {
     "s": "Ra",
@@ -1229,7 +1493,10 @@
     "family": "Alkaline earth",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A radioactive alkaline earth metal.",
+    "unique": "Radium historically contributed to early radiotherapy.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/88"
   },
   {
     "s": "Ac",
@@ -1243,7 +1510,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A radioactive actinide.",
+    "unique": "Actinium-225 is used in targeted alpha therapy research and treatment.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/89"
   },
   {
     "s": "Th",
@@ -1257,7 +1527,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A naturally occurring radioactive actinide.",
+    "unique": "Thorium-232 is investigated as a fertile nuclear material.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/90"
   },
   {
     "s": "Pa",
@@ -1271,7 +1544,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A scarce radioactive actinide.",
+    "unique": "Protactinium occurs in uranium decay chains.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/91"
   },
   {
     "s": "U",
@@ -1285,7 +1561,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A naturally occurring radioactive actinide.",
+    "unique": "Uranium-235 is fissile.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/92"
   },
   {
     "s": "Np",
@@ -1299,7 +1578,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A radioactive actinide.",
+    "unique": "Neptunium was the first transuranium element discovered.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/93"
   },
   {
     "s": "Pu",
@@ -1313,7 +1595,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A radioactive actinide.",
+    "unique": "Plutonium-238 supplies heat in radioisotope power systems.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/94"
   },
   {
     "s": "Am",
@@ -1327,7 +1612,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic radioactive actinide.",
+    "unique": "Americium-241 is used in some smoke detectors.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/95"
   },
   {
     "s": "Cm",
@@ -1341,7 +1629,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic radioactive actinide.",
+    "unique": "Curium isotopes have been used in planetary spectroscopy instruments.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/96"
   },
   {
     "s": "Bk",
@@ -1355,7 +1646,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic radioactive actinide.",
+    "unique": "Berkelium-249 has served as a target for superheavy-element research.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/97"
   },
   {
     "s": "Cf",
@@ -1369,7 +1663,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic radioactive actinide.",
+    "unique": "Californium-252 is a compact neutron source.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/98"
   },
   {
     "s": "Es",
@@ -1383,7 +1680,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic radioactive actinide.",
+    "unique": "Einsteinium was identified in debris from the first thermonuclear test.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/99"
   },
   {
     "s": "Fm",
@@ -1397,7 +1697,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic radioactive actinide.",
+    "unique": "Fermium was also discovered in thermonuclear-test debris.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/100"
   },
   {
     "s": "Md",
@@ -1411,7 +1714,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic radioactive actinide.",
+    "unique": "Mendelevium was named for Dmitri Mendeleev.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/101"
   },
   {
     "s": "No",
@@ -1425,7 +1731,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic radioactive actinide.",
+    "unique": "Nobelium unusually favours the +2 oxidation state in aqueous chemistry.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/102"
   },
   {
     "s": "Lr",
@@ -1439,7 +1748,10 @@
     "family": "Actinide",
     "state": "Solid",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic radioactive actinide.",
+    "unique": "Lawrencium has an unusual predicted ground-state electron configuration.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/103"
   },
   {
     "s": "Rf",
@@ -1453,7 +1765,12 @@
     "family": "Transition metal",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Chemical experiments support its relationship to group 4 metals.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/104",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Db",
@@ -1467,7 +1784,12 @@
     "family": "Transition metal",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Its chemistry has been investigated using very small numbers of atoms.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/105",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Sg",
@@ -1481,7 +1803,12 @@
     "family": "Transition metal",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Seaborgium was named for Glenn Seaborg during his lifetime.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/106",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Bh",
@@ -1495,7 +1822,12 @@
     "family": "Transition metal",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Bohrium is named for Niels Bohr.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/107",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Hs",
@@ -1509,7 +1841,12 @@
     "family": "Transition metal",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Hassium tetroxide experiments support its relationship to osmium.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/108",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Mt",
@@ -1523,7 +1860,12 @@
     "family": "Uncertain classification",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Meitnerium honours physicist Lise Meitner.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/109",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Ds",
@@ -1537,7 +1879,12 @@
     "family": "Uncertain classification",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Darmstadtium is named for Darmstadt, Germany.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/110",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Rg",
@@ -1551,7 +1898,12 @@
     "family": "Uncertain classification",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Roentgenium honours the discoverer of X-rays.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/111",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Cn",
@@ -1565,7 +1917,12 @@
     "family": "Uncertain classification",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Experiments suggest unusually volatile metallic behaviour.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/112",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Nh",
@@ -1579,7 +1936,12 @@
     "family": "Uncertain classification",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Nihonium is named after Japan.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/113",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Fl",
@@ -1593,7 +1955,12 @@
     "family": "Uncertain classification",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Relativistic effects are important to its predicted chemistry.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/114",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Mc",
@@ -1607,7 +1974,12 @@
     "family": "Uncertain classification",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Moscovium is named for the Moscow region.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/115",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Lv",
@@ -1621,7 +1993,12 @@
     "family": "Uncertain classification",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Livermorium honours Lawrence Livermore National Laboratory.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/116",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Ts",
@@ -1635,7 +2012,12 @@
     "family": "Uncertain classification",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Tennessine honours contributions from Tennessee research institutions.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/117",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   },
   {
     "s": "Og",
@@ -1649,6 +2031,11 @@
     "family": "Uncertain classification",
     "state": "Uncertain",
     "mp": null,
-    "bp": null
+    "bp": null,
+    "description": "A synthetic superheavy element.",
+    "unique": "Although placed in group 18, its bulk properties remain experimentally undetermined.",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/element/118",
+    "mpStatus": "Unknown",
+    "bpStatus": "Unknown"
   }
 ]
