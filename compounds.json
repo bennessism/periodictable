@@ -40,7 +40,11 @@
         1
       ]
     ],
-    "note": "Bent"
+    "note": "Bent",
+    "geometry": "Bent",
+    "angle": "104.5°",
+    "polarity": "Polar",
+    "mass": 18.015
   },
   {
     "formula": "CO₂",
@@ -83,7 +87,15 @@
         2
       ]
     ],
-    "note": "Linear; sublimes at approximately −78.5 °C at 1 atm"
+    "note": "Linear; sublimes at approximately −78.5 °C at 1 atm",
+    "geometry": "Linear",
+    "angle": "180°",
+    "polarity": "Nonpolar",
+    "mass": 44.009,
+    "mpStatus": "N/A at 1 atm",
+    "bpStatus": "N/A at 1 atm",
+    "sublimation": -78.5,
+    "phaseNote": "Triple point: −56.6 °C, approximately 5.18 bar."
   },
   {
     "formula": "CH₄",
@@ -148,7 +160,11 @@
         1
       ]
     ],
-    "note": "Tetrahedral"
+    "note": "Tetrahedral",
+    "geometry": "Tetrahedral",
+    "angle": "109.5°",
+    "polarity": "Nonpolar",
+    "mass": 16.043
   },
   {
     "formula": "NH₃",
@@ -202,7 +218,11 @@
         1
       ]
     ],
-    "note": "Trigonal pyramidal"
+    "note": "Trigonal pyramidal",
+    "geometry": "Trigonal pyramidal",
+    "angle": "≈107°",
+    "polarity": "Polar",
+    "mass": 17.031
   },
   {
     "formula": "NaCl",
@@ -215,7 +235,11 @@
     "bp": 1465,
     "atoms": [],
     "bonds": [],
-    "note": "Ionic crystal; no discrete molecules in solid"
+    "note": "Ionic crystal; no discrete molecules in solid",
+    "geometry": "Ionic lattice",
+    "angle": "N/A",
+    "polarity": "N/A",
+    "mass": 58.44
   },
   {
     "formula": "H₂O₂",
@@ -269,7 +293,12 @@
         1
       ]
     ],
-    "note": "Nonplanar; decomposes on heating"
+    "note": "Nonplanar; decomposes on heating",
+    "geometry": "Nonplanar",
+    "angle": "Multiple angles",
+    "polarity": "Polar",
+    "mass": 34.014,
+    "bpStatus": "Decomposes on heating"
   },
   {
     "formula": "CO",
@@ -301,7 +330,11 @@
         3
       ]
     ],
-    "note": "Linear"
+    "note": "Linear",
+    "geometry": "Linear diatomic",
+    "angle": "N/A",
+    "polarity": "Polar",
+    "mass": 28.01
   },
   {
     "formula": "C₂H₆",
@@ -399,7 +432,11 @@
         1
       ]
     ],
-    "note": "Staggered conformation"
+    "note": "Staggered conformation",
+    "geometry": "Tetrahedral around each carbon",
+    "angle": "≈109.5°",
+    "polarity": "Nonpolar",
+    "mass": 30.07
   },
   {
     "formula": "HCl",
@@ -431,7 +468,11 @@
         1
       ]
     ],
-    "note": "Linear"
+    "note": "Linear",
+    "geometry": "Linear diatomic",
+    "angle": "N/A",
+    "polarity": "Polar",
+    "mass": 36.46
   },
   {
     "formula": "CaCO₃",
@@ -445,7 +486,13 @@
     "bp": null,
     "atoms": [],
     "bonds": [],
-    "note": "Ionic crystal; decomposes before ordinary boiling"
+    "note": "Ionic crystal; decomposes before ordinary boiling",
+    "geometry": "Ionic lattice",
+    "angle": "N/A",
+    "polarity": "N/A",
+    "mass": 100.086,
+    "mpStatus": "Decomposes on heating",
+    "bpStatus": "N/A at 1 atm"
   },
   {
     "formula": "SiO₂",
@@ -458,7 +505,11 @@
     "bp": null,
     "atoms": [],
     "bonds": [],
-    "note": "Network solid; properties depend on form"
+    "note": "Network solid; properties depend on form",
+    "geometry": "Network solid",
+    "angle": "Form-dependent",
+    "polarity": "N/A",
+    "mass": 60.084
   },
   {
     "formula": "C₂H₅OH",
@@ -472,6 +523,10 @@
     "bp": 78.37,
     "atoms": [],
     "bonds": [],
-    "note": "Molecular structure pending"
+    "note": "Molecular structure pending",
+    "geometry": "Tetrahedral around carbon; bent around oxygen",
+    "angle": "Multiple angles",
+    "polarity": "Polar",
+    "mass": 46.069
   }
 ]
